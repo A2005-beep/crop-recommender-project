@@ -1,0 +1,7 @@
+
+/* Minimal styles to make the app clean. You can replace with Tailwind setup later. */
+:root{--accent:#16a34a;--muted:#6b7280}
+body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial; margin:0; background:#f7fafc; color:#0f172a}
+.container{max-width:900px;margin:2rem auto;padding:1rem}
+.card{background:#fff;border-radius:12px;padding:1rem;box-shadow:0 6px 20px rgba(2,6,23,0.06)}
+.btn{background:var(--accent);color:#fff;padding:.6rem .9rem;border-radius:8px;border:none;font-weight:700}
